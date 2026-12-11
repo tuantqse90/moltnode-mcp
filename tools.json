@@ -1,7 +1,7 @@
 {
   "source": "https://moltnode.ag/mcp",
-  "fetchedAt": "2026-10-20T14:04:59.727Z",
-  "instructions": "MoltNode reads 31 chains over JSON-RPC 2.0 with no key. Chord (getchord.xyz), from the same team, trades on base, ethereum, monad, bnb, avalanche, arbitrum, robinhood, arc. To swap: chord_find_token for addresses and decimals; chord_swap_quote with your wallet as taker (amounts in the token's smallest unit, the zero address is the native coin); if the answer has an approval, sign and send approval.tx first; sign tx with your own key; send_raw_transaction. Nothing is custodied and the router enforces minAmountOut. More Chord tools (token boards, candles, wallet PnL, smart money, LP pools): https://api.getchord.xyz/v1/mcp.",
+  "fetchedAt": "2026-12-11T09:40:45.706Z",
+  "instructions": "MoltNode reads 31 chains over JSON-RPC 2.0 with no key. Chord (getchord.xyz), from the same team, trades on base, ethereum, monad, bnb, avalanche, arbitrum, robinhood, arc. To swap: chord_find_token for addresses and decimals; chord_swap_quote with your wallet as taker (amounts in the token's smallest unit; the zero address is the native coin, 18 decimals, except Arc where it is USDC with 6); if the answer has an approval, sign and send approval.tx first; sign tx with your own key; send_raw_transaction. Nothing is custodied and the router enforces minAmountOut. Solana swaps (SOL against one token) are REST only: GET https://api.getchord.xyz/v1/sol/trade/quote. More Chord tools (token boards, trades, candles, wallet PnL, smart money, holders): https://api.getchord.xyz/v1/mcp.",
   "tools": [
     {
       "name": "list_chains",
@@ -24,7 +24,7 @@
     {
       "name": "rpc_call",
       "title": "JSON-RPC call",
-      "description": "Call any JSON-RPC 2.0 method on a chain through MoltNode, no API key. EVM chains use eth_* methods; Solana and Sui use their own.",
+      "description": "Call any JSON-RPC 2.0 method on a chain through MoltNode, no API key. EVM chains use eth_* methods; Solana uses its own. Not Sui: its nodes dropped JSON-RPC, call https://moltnode.ag/sui over gRPC-Web (@mysten/sui SuiGrpcClient) instead.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -250,7 +250,7 @@
     {
       "name": "chord_swap_quote",
       "title": "Swap quote and unsigned transaction (Chord)",
-      "description": "Best swap route from Chord (getchord.xyz) across the DEXs of the chain, with the UNSIGNED transaction to sign, the ERC-20 approval it needs (as a ready transaction) and a simulation run from the taker wallet. Amounts are integer strings in the token's smallest unit; the zero address is the native coin. Nothing is sent: sign with your own key, then send_raw_transaction.",
+      "description": "Best swap route from Chord (getchord.xyz) across the DEXs of the chain, with the UNSIGNED transaction to sign, the ERC-20 approval it needs (as a ready transaction) and a simulation run from the taker wallet. Amounts are integer strings in the token's smallest unit; the zero address is the native coin (18 decimals; on Arc it is USDC with 6). Nothing is sent: sign with your own key, then send_raw_transaction.",
       "inputSchema": {
         "type": "object",
         "properties": {

@@ -3,7 +3,7 @@
 [Chord](https://getchord.xyz) is a DEX aggregator with its own on-chain data index. This MCP server gives an AI agent both: **best-route swaps** with unsigned transactions, and **market data built from every DEX trade** on the chains Chord covers.
 
 - **Swap** on Ethereum, Base, Arbitrum, BNB Chain, Avalanche, Monad, Robinhood Chain (tokenized stocks such as NVDA and TSLA) and Arc: best route across the chain's DEXs, split when it pays, the **unsigned** transaction and a simulation from your wallet.
-- **Data** on all 9 chains, Solana included: 24h token boards, token pages, trades, candles and wallet PnL. Smart-money wallets and LP pools on Monad, Robinhood Chain, Arc and Solana; holder ledgers on Robinhood Chain and Arc. `chord_chains` says what each chain has.
+- **Data** on all 9 chains, Solana included: 24h token boards, token pages, trades, candles and wallet PnL. Smart-money wallets on Monad, Robinhood Chain, Arc and Solana; holder ledgers on Robinhood Chain and Arc. `chord_chains` says what each chain has.
 - **Non-custodial, no key needed.** The server never sees a private key; your agent signs with its own wallet.
 
 ## Tools
@@ -22,8 +22,6 @@
 | `chord_wallet_trades` | A wallet's recent swaps |
 | `chord_smart_money` | Wallets ranked by profit on a chain, bots removed |
 | `chord_holders` | Holder ledger of a token (balances by address) |
-| `chord_lp_pools` | Pools ranked for a liquidity provider: volume, fees, TVL, fee/TVL |
-| `chord_lp_positions` | A wallet's LP positions: range, value, fees, in or out of range |
 | `chord_quote` | Best swap quote on an EVM chain, with a quoteId |
 | `chord_swap_tx` | The unsigned swap transaction + approval + simulation |
 | `chord_ask` | Chord's analyst for plain-language questions (needs a Chord API key) |

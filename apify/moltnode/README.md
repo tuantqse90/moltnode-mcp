@@ -72,7 +72,7 @@ Apify's own MCP server (`mcp.apify.com`) can also call this Actor as a tool.
 ## How a swap works
 
 1. `chord_find_token` for the token addresses and decimals (similar tickers are common, so compare addresses).
-2. `chord_swap_quote` with your wallet as `taker`. Amounts are integers in the token's smallest unit; the zero address means the native coin.
+2. `chord_swap_quote` with your wallet as `taker`. Amounts are integers in the token's smallest unit; the zero address means the native coin (18 decimals, except Arc where it is USDC with 6).
 3. If the answer has an `approval`, sign and send `approval.tx` first.
 4. Sign `tx` with your own key, then `send_raw_transaction`.
 

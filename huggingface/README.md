@@ -50,7 +50,7 @@ Read-only: nothing here signs or broadcasts. A swap quote returns an unsigned tr
 
 Or add it from your Hugging Face MCP settings (https://huggingface.co/settings/mcp).
 
-The full hosted server, with `send_raw_transaction`, is at `https://moltnode.ag/mcp` (no key). Chord's own MCP server, with 17 tools including smart money, holders and LP pools, is at `https://api.getchord.xyz/v1/mcp`.
+The full hosted server, with `send_raw_transaction`, is at `https://moltnode.ag/mcp` (no key). Chord's own MCP server, with token boards, candles, wallet PnL, smart money and holders, is at `https://api.getchord.xyz/v1/mcp`.
 
 - MoltNode: https://moltnode.ag/agents
 - Chord: https://getchord.xyz

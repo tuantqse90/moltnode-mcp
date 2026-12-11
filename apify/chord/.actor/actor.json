@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "chord-mcp",
   "title": "Chord: DEX Aggregator and On-Chain Market Data MCP Server",
-  "description": "MCP server for AI agents: best-route swap quotes and unsigned transactions on 8 EVM chains, plus token boards, candles, trades, wallet PnL, smart money, holders and LP pools on 9 chains including Solana. Non-custodial, no key needed.",
+  "description": "MCP server for AI agents: best-route swap quotes and unsigned transactions on Ethereum, Base, Arbitrum, BNB Chain, Avalanche, Monad, Robinhood Chain and Arc, plus token boards, candles, trades, wallet PnL, smart money and holders, Solana data included. Non-custodial, no key needed.",
   "version": "1.2",
   "buildTag": "latest",
   "usesStandbyMode": true,
