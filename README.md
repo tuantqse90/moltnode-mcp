@@ -2,6 +2,8 @@
 
 # MoltNode by Chord: MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tuantqse90-moltnode-mcp-91853b22/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tuantqse90-moltnode-mcp-91853b22)
+
 <!-- mcp-name: io.github.tuantqse90/moltnode -->
 
 Read 31 blockchains and swap tokens from any AI agent. One hosted MCP server, no API key, no signup.
