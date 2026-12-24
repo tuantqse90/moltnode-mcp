@@ -1,6 +1,6 @@
 # MoltNode by Chord: Blockchain RPC and Swap MCP Server
 
-Give any AI agent read access to **31 blockchains** and **best-route token swaps**, through one MCP server.
+Give any AI agent read access to **many blockchains** and **best-route token swaps**, through one MCP server.
 
 - **Read** any chain over JSON-RPC: Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, Solana, Avalanche, Monad, HyperEVM, Berachain, Sonic, Sui and 18 more. MoltNode fails over across several RPC providers per chain.
 - **Trade** through [Chord](https://getchord.xyz), a DEX aggregator, on Ethereum, Base, Monad, BNB Chain, Avalanche, Arbitrum, Robinhood Chain and Arc: best route across the chain's DEXs, the **unsigned** transaction, the ERC-20 approval it needs and a simulation run from your wallet.

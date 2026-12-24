@@ -5,14 +5,14 @@
     "url": "https://getchord.xyz"
   },
   "metadata": {
-    "description": "MoltNode by Chord: on-chain reads on 31 chains, swaps and market data from Chord, for Claude Code.",
+    "description": "MoltNode by Chord: on-chain reads on many chains, swaps and market data from Chord, for Claude Code.",
     "version": "1.1.6"
   },
   "plugins": [
     {
       "name": "moltnode",
       "source": "./",
-      "description": "Read 31 blockchains and swap via Chord: two hosted MCP servers (MoltNode, Chord) and four skills (moltnode, chord-swap, chord, chord-charts). No API key.",
+      "description": "Read many blockchains and swap via Chord: two hosted MCP servers (MoltNode, Chord) and four skills (moltnode, chord-swap, chord, chord-charts). No API key.",
       "version": "1.1.6",
       "author": {
         "name": "Chord",

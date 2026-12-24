@@ -8,7 +8,7 @@ sdk_version: 6.30.0
 app_file: app.py
 pinned: false
 license: mit
-short_description: Read 31 blockchains + swap quotes and DEX data via MCP
+short_description: Read many blockchains + swap quotes and DEX data via MCP
 tags:
   - mcp-server
   - blockchain
@@ -22,7 +22,7 @@ tags:
 
 # MoltNode by Chord
 
-Read 31 blockchains and get best-route swap quotes and on-chain market data from [Chord](https://getchord.xyz), from any AI agent. This Space is an **MCP server**.
+Read many blockchains and get best-route swap quotes and on-chain market data from [Chord](https://getchord.xyz), from any AI agent. This Space is an **MCP server**.
 
 | Tool | What it does |
 |---|---|

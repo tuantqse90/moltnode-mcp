@@ -200,7 +200,7 @@ TABS = [
     (wallet_pnl, [_chain(DATA_CHAINS, "base"), gr.Textbox(label="Wallet")], "Wallet PnL"),
 ]
 
-DESCRIPTION = """Read 31 blockchains and get best-route swap quotes and on-chain market data from [Chord](https://getchord.xyz).
+DESCRIPTION = """Read many blockchains and get best-route swap quotes and on-chain market data from [Chord](https://getchord.xyz).
 Read-only: a swap quote returns an **unsigned** transaction for your own wallet; nothing is signed or sent here.
 This Space is an MCP server (see "Use via API or MCP" below). The full server with broadcast is at `https://moltnode.ag/mcp`."""
 
